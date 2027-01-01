@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.transfer/
+.env
+*.log
+*.sqlite3-wal
+*.sqlite3-shm
